@@ -2,8 +2,8 @@
   "version": 2,
   "points": {
     "RED": 46,
-    "GREEN": 69,
-    "BLUE": 50,
+    "GREEN": 78,
+    "BLUE": 60,
     "YELLO": 52,
     "TCD": 5,
     "BRD": 1
@@ -3131,13 +3131,6 @@
       "clan": "GREEN",
       "credit": 1
     },
-    "111": {
-      "tier": "star",
-      "uid": "77",
-      "user": "Electrosounds",
-      "clan": "GREEN",
-      "credit": 1
-    },
     "2176": {
       "tier": "epic",
       "uid": "1010",
@@ -3200,6 +3193,20 @@
       "user": "AlmazitiGD",
       "clan": null,
       "credit": 0
+    },
+    "2195": {
+      "tier": "epic",
+      "uid": "94",
+      "user": "masterfes",
+      "clan": "BLUE",
+      "credit": 10
+    },
+    "2200": {
+      "tier": "epic",
+      "uid": "98",
+      "user": "truRoz",
+      "clan": "GREEN",
+      "credit": 10
     }
   }
 }
