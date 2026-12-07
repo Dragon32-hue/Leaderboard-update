@@ -2,7 +2,7 @@
   "version": 2,
   "points": {
     "RED": 46,
-    "GREEN": 82,
+    "GREEN": 81,
     "BLUE": 60,
     "YELLO": 52,
     "TCD": 5,
@@ -3115,13 +3115,6 @@
       "uid": "117",
       "user": "thevoidjake",
       "clan": "BRD",
-      "credit": 1
-    },
-    "142": {
-      "tier": "star",
-      "uid": "77",
-      "user": "Electrosounds",
-      "clan": "GREEN",
       "credit": 1
     },
     "2176": {
