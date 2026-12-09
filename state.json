@@ -1,7 +1,7 @@
 {
   "version": 2,
   "points": {
-    "RED": 46,
+    "RED": 51,
     "GREEN": 81,
     "BLUE": 60,
     "YELLO": 52,
@@ -3200,6 +3200,20 @@
       "user": "truRoz",
       "clan": "GREEN",
       "credit": 5
+    },
+    "2212": {
+      "tier": "featured",
+      "uid": "958",
+      "user": "VampierKnife",
+      "clan": "RED",
+      "credit": 5
+    },
+    "2206": {
+      "tier": "star",
+      "uid": "1126",
+      "user": "Mhaisiga",
+      "clan": null,
+      "credit": 0
     }
   }
 }
