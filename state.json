@@ -2,7 +2,7 @@
   "version": 2,
   "points": {
     "RED": 51,
-    "GREEN": 80,
+    "GREEN": 81,
     "BLUE": 60,
     "YELLO": 52,
     "TCD": 5,
@@ -10,7 +10,7 @@
   },
   "levels": {
     "409": {
-      "tier": "star",
+      "tier": "mythic",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -3207,6 +3207,13 @@
       "user": "Mhaisiga",
       "clan": null,
       "credit": 0
+    },
+    "1079": {
+      "tier": "star",
+      "uid": "77",
+      "user": "Electrosounds",
+      "clan": "GREEN",
+      "credit": 1
     }
   }
 }
