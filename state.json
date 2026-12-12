@@ -2,7 +2,7 @@
   "version": 2,
   "points": {
     "RED": 51,
-    "GREEN": 81,
+    "GREEN": 83,
     "BLUE": 60,
     "YELLO": 52,
     "TCD": 5,
@@ -10,7 +10,7 @@
   },
   "levels": {
     "409": {
-      "tier": "mythic",
+      "tier": "star",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -666,13 +666,6 @@
       "user": "Miroor",
       "clan": "YELLO",
       "credit": 10
-    },
-    "1019": {
-      "tier": "epic",
-      "uid": "501",
-      "user": "Syne",
-      "clan": null,
-      "credit": 0
     },
     "1537": {
       "tier": "epic",
@@ -1806,13 +1799,6 @@
       "uid": "94",
       "user": "masterfes",
       "clan": "BLUE",
-      "credit": 1
-    },
-    "108": {
-      "tier": "star",
-      "uid": "77",
-      "user": "Electrosounds",
-      "clan": "GREEN",
       "credit": 1
     },
     "1456": {
@@ -3209,6 +3195,27 @@
       "credit": 0
     },
     "1079": {
+      "tier": "star",
+      "uid": "77",
+      "user": "Electrosounds",
+      "clan": "GREEN",
+      "credit": 1
+    },
+    "111": {
+      "tier": "star",
+      "uid": "77",
+      "user": "Electrosounds",
+      "clan": "GREEN",
+      "credit": 1
+    },
+    "133": {
+      "tier": "star",
+      "uid": "77",
+      "user": "Electrosounds",
+      "clan": "GREEN",
+      "credit": 1
+    },
+    "142": {
       "tier": "star",
       "uid": "77",
       "user": "Electrosounds",
