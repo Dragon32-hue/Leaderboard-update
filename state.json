@@ -3,14 +3,14 @@
   "points": {
     "RED": 51,
     "GREEN": 83,
-    "BLUE": 60,
+    "BLUE": 61,
     "YELLO": 52,
     "TCD": 5,
     "BRD": 1
   },
   "levels": {
     "409": {
-      "tier": "star",
+      "tier": "mythic",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -3220,6 +3220,13 @@
       "uid": "77",
       "user": "Electrosounds",
       "clan": "GREEN",
+      "credit": 1
+    },
+    "2213": {
+      "tier": "star",
+      "uid": "94",
+      "user": "masterfes",
+      "clan": "BLUE",
       "credit": 1
     }
   }
