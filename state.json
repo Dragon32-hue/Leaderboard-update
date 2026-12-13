@@ -2,7 +2,7 @@
   "version": 2,
   "points": {
     "RED": 51,
-    "GREEN": 83,
+    "GREEN": 79,
     "BLUE": 61,
     "YELLO": 52,
     "TCD": 5,
@@ -1445,11 +1445,11 @@
       "credit": 5
     },
     "767": {
-      "tier": "featured",
+      "tier": "star",
       "uid": "77",
-      "user": "Electrosounds",
+      "user": "electrosounds",
       "clan": "GREEN",
-      "credit": 5
+      "credit": 1
     },
     "258": {
       "tier": "featured",
