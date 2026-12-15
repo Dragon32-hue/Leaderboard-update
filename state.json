@@ -4,13 +4,13 @@
     "RED": 51,
     "GREEN": 88,
     "BLUE": 61,
-    "YELLO": 52,
+    "YELLO": 57,
     "TCD": 5,
     "BRD": 1
   },
   "levels": {
     "409": {
-      "tier": "star",
+      "tier": "mythic",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -3234,6 +3234,20 @@
       "uid": "77",
       "user": "electrosounds",
       "clan": "GREEN",
+      "credit": 5
+    },
+    "2219": {
+      "tier": "epic",
+      "uid": "1135",
+      "user": "poo",
+      "clan": null,
+      "credit": 0
+    },
+    "2218": {
+      "tier": "featured",
+      "uid": "268",
+      "user": "pimsik",
+      "clan": "YELLO",
       "credit": 5
     }
   }
