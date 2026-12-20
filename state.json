@@ -3,14 +3,14 @@
   "points": {
     "RED": 51,
     "GREEN": 93,
-    "BLUE": 61,
+    "BLUE": 62,
     "YELLO": 62,
     "TCD": 5,
     "BRD": 1
   },
   "levels": {
     "409": {
-      "tier": "mythic",
+      "tier": "star",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -3230,7 +3230,7 @@
       "credit": 5
     },
     "2219": {
-      "tier": "epic",
+      "tier": "legendary",
       "uid": "1135",
       "user": "poo",
       "clan": null,
@@ -3256,6 +3256,13 @@
       "user": "electrosounds",
       "clan": "GREEN",
       "credit": 5
+    },
+    "2183": {
+      "tier": "star",
+      "uid": "1068",
+      "user": "HaturzCarrier",
+      "clan": "BLUE",
+      "credit": 1
     }
   }
 }
