@@ -4,13 +4,13 @@
     "RED": 51,
     "GREEN": 93,
     "BLUE": 61,
-    "YELLO": 57,
+    "YELLO": 62,
     "TCD": 5,
     "BRD": 1
   },
   "levels": {
     "409": {
-      "tier": "star",
+      "tier": "mythic",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -3237,11 +3237,11 @@
       "credit": 0
     },
     "2218": {
-      "tier": "featured",
+      "tier": "epic",
       "uid": "268",
       "user": "pimsik",
       "clan": "YELLO",
-      "credit": 5
+      "credit": 10
     },
     "2125": {
       "tier": "star",
