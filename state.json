@@ -2,7 +2,7 @@
   "version": 2,
   "points": {
     "RED": 51,
-    "GREEN": 93,
+    "GREEN": 89,
     "BLUE": 62,
     "YELLO": 62,
     "TCD": 5,
@@ -10,7 +10,7 @@
   },
   "levels": {
     "409": {
-      "tier": "star",
+      "tier": "mythic",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -1249,11 +1249,11 @@
       "credit": 5
     },
     "1545": {
-      "tier": "featured",
+      "tier": "star",
       "uid": "77",
-      "user": "Electrosounds",
+      "user": "electrosounds",
       "clan": "GREEN",
-      "credit": 5
+      "credit": 1
     },
     "284": {
       "tier": "featured",
