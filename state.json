@@ -2,15 +2,15 @@
   "version": 2,
   "points": {
     "RED": 51,
-    "GREEN": 89,
+    "GREEN": 93,
     "BLUE": 62,
     "YELLO": 62,
     "TCD": 5,
-    "BRD": 1
+    "BRD": -3
   },
   "levels": {
     "409": {
-      "tier": "mythic",
+      "tier": "star",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -1249,11 +1249,11 @@
       "credit": 5
     },
     "1545": {
-      "tier": "star",
+      "tier": "featured",
       "uid": "77",
       "user": "electrosounds",
       "clan": "GREEN",
-      "credit": 1
+      "credit": 5
     },
     "284": {
       "tier": "featured",
@@ -1508,11 +1508,11 @@
       "credit": 0
     },
     "664": {
-      "tier": "featured",
+      "tier": "star",
       "uid": "117",
       "user": "thevoidjake",
       "clan": "BRD",
-      "credit": 5
+      "credit": 1
     },
     "1945": {
       "tier": "featured",
