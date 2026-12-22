@@ -6,7 +6,7 @@
     "BLUE": 62,
     "YELLO": 62,
     "TCD": 5,
-    "BRD": -3
+    "BRD": 1
   },
   "levels": {
     "409": {
@@ -1508,11 +1508,11 @@
       "credit": 0
     },
     "664": {
-      "tier": "star",
+      "tier": "featured",
       "uid": "117",
       "user": "thevoidjake",
       "clan": "BRD",
-      "credit": 1
+      "credit": 5
     },
     "1945": {
       "tier": "featured",
