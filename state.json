@@ -3,7 +3,7 @@
   "points": {
     "RED": 51,
     "GREEN": 93,
-    "BLUE": 62,
+    "BLUE": 82,
     "YELLO": 62,
     "TCD": 5,
     "BRD": 1
@@ -3268,6 +3268,34 @@
       "tier": "featured",
       "uid": "1144",
       "user": "CgeoTEAM",
+      "clan": null,
+      "credit": 0
+    },
+    "2224": {
+      "tier": "epic",
+      "uid": "94",
+      "user": "masterfes",
+      "clan": "BLUE",
+      "credit": 10
+    },
+    "2226": {
+      "tier": "epic",
+      "uid": "94",
+      "user": "masterfes",
+      "clan": "BLUE",
+      "credit": 10
+    },
+    "2222": {
+      "tier": "featured",
+      "uid": "1143",
+      "user": "MojangRed",
+      "clan": null,
+      "credit": 0
+    },
+    "2228": {
+      "tier": "star",
+      "uid": "1145",
+      "user": "AlmazitiGDTwo",
       "clan": null,
       "credit": 0
     }
