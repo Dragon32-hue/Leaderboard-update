@@ -10,7 +10,7 @@
   },
   "levels": {
     "409": {
-      "tier": "star",
+      "tier": "mythic",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -3263,6 +3263,13 @@
       "user": "HaturzCarrier",
       "clan": "BLUE",
       "credit": 1
+    },
+    "2225": {
+      "tier": "featured",
+      "uid": "1144",
+      "user": "CgeoTEAM",
+      "clan": null,
+      "credit": 0
     }
   }
 }
