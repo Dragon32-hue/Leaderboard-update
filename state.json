@@ -3,14 +3,14 @@
   "points": {
     "RED": 51,
     "GREEN": 93,
-    "BLUE": 82,
+    "BLUE": 72,
     "YELLO": 62,
     "TCD": 5,
     "BRD": 1
   },
   "levels": {
     "409": {
-      "tier": "mythic",
+      "tier": "star",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -3270,13 +3270,6 @@
       "user": "CgeoTEAM",
       "clan": null,
       "credit": 0
-    },
-    "2224": {
-      "tier": "epic",
-      "uid": "94",
-      "user": "masterfes",
-      "clan": "BLUE",
-      "credit": 10
     },
     "2226": {
       "tier": "epic",
