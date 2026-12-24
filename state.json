@@ -192,7 +192,7 @@
       "credit": 20
     },
     "1663": {
-      "tier": "legendary",
+      "tier": "star",
       "uid": "892",
       "user": "OmaxMorales",
       "clan": null,
@@ -2334,13 +2334,6 @@
       "credit": 1
     },
     "1842": {
-      "tier": "star",
-      "uid": "964",
-      "user": "Dragonix",
-      "clan": null,
-      "credit": 0
-    },
-    "1844": {
       "tier": "star",
       "uid": "964",
       "user": "Dragonix",
