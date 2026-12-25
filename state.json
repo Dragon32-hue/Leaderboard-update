@@ -2,7 +2,7 @@
   "version": 2,
   "points": {
     "RED": 51,
-    "GREEN": 93,
+    "GREEN": 89,
     "BLUE": 72,
     "YELLO": 62,
     "TCD": 5,
@@ -1221,7 +1221,7 @@
       "credit": 0
     },
     "686": {
-      "tier": "star",
+      "tier": "featured",
       "uid": "157",
       "user": "Nurasaill",
       "clan": null,
@@ -2915,11 +2915,11 @@
       "credit": 10
     },
     "2086": {
-      "tier": "featured",
+      "tier": "star",
       "uid": "98",
       "user": "truRoz",
       "clan": "GREEN",
-      "credit": 5
+      "credit": 1
     },
     "622": {
       "tier": "featured",
