@@ -2,7 +2,7 @@
   "version": 2,
   "points": {
     "RED": 51,
-    "GREEN": 89,
+    "GREEN": 93,
     "BLUE": 72,
     "YELLO": 62,
     "TCD": 5,
@@ -2915,11 +2915,11 @@
       "credit": 10
     },
     "2086": {
-      "tier": "star",
+      "tier": "featured",
       "uid": "98",
       "user": "truRoz",
       "clan": "GREEN",
-      "credit": 1
+      "credit": 5
     },
     "622": {
       "tier": "featured",
