@@ -3,7 +3,7 @@
   "points": {
     "RED": 51,
     "GREEN": 98,
-    "BLUE": 71,
+    "BLUE": 72,
     "YELLO": 62,
     "TCD": 5,
     "BRD": 1
@@ -3284,6 +3284,20 @@
       "user": "electrosounds",
       "clan": "GREEN",
       "credit": 5
+    },
+    "657": {
+      "tier": "star",
+      "uid": "94",
+      "user": "masterfes",
+      "clan": "BLUE",
+      "credit": 1
+    },
+    "2232": {
+      "tier": "star",
+      "uid": "1150",
+      "user": "Tofas",
+      "clan": null,
+      "credit": 0
     }
   }
 }
