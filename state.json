@@ -2,8 +2,8 @@
   "version": 2,
   "points": {
     "RED": 51,
-    "GREEN": 93,
-    "BLUE": 72,
+    "GREEN": 98,
+    "BLUE": 71,
     "YELLO": 62,
     "TCD": 5,
     "BRD": 1
@@ -2480,13 +2480,6 @@
       "clan": null,
       "credit": 0
     },
-    "657": {
-      "tier": "star",
-      "uid": "94",
-      "user": "masterfes",
-      "clan": "BLUE",
-      "credit": 1
-    },
     "1943": {
       "tier": "star",
       "uid": "98",
@@ -3284,6 +3277,13 @@
       "user": "Dragonix",
       "clan": null,
       "credit": 0
+    },
+    "2237": {
+      "tier": "featured",
+      "uid": "77",
+      "user": "electrosounds",
+      "clan": "GREEN",
+      "credit": 5
     }
   }
 }
