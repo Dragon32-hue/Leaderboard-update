@@ -2,15 +2,15 @@
   "version": 2,
   "points": {
     "RED": 51,
-    "GREEN": 98,
+    "GREEN": 108,
     "BLUE": 72,
     "YELLO": 62,
     "TCD": 5,
-    "BRD": -8
+    "BRD": 1
   },
   "levels": {
     "409": {
-      "tier": "mythic",
+      "tier": "star",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -514,11 +514,11 @@
       "credit": 0
     },
     "1692": {
-      "tier": "star",
+      "tier": "epic",
       "uid": "117",
       "user": "thevoidjake",
       "clan": "BRD",
-      "credit": 1
+      "credit": 10
     },
     "424": {
       "tier": "epic",
@@ -3298,6 +3298,13 @@
       "user": "Tofas",
       "clan": null,
       "credit": 0
+    },
+    "2242": {
+      "tier": "epic",
+      "uid": "1115",
+      "user": "Gregory777",
+      "clan": "GREEN",
+      "credit": 10
     }
   }
 }
