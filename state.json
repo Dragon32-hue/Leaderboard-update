@@ -4,13 +4,13 @@
     "RED": 51,
     "GREEN": 108,
     "BLUE": 72,
-    "YELLO": 62,
+    "YELLO": 63,
     "TCD": 5,
     "BRD": 1
   },
   "levels": {
     "409": {
-      "tier": "star",
+      "tier": "mythic",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -3298,6 +3298,20 @@
       "user": "Gregory777",
       "clan": "GREEN",
       "credit": 10
+    },
+    "763": {
+      "tier": "star",
+      "uid": "218",
+      "user": "Bboppa",
+      "clan": null,
+      "credit": 0
+    },
+    "2246": {
+      "tier": "star",
+      "uid": "268",
+      "user": "Pimsik",
+      "clan": "YELLO",
+      "credit": 1
     }
   }
 }
