@@ -1,7 +1,7 @@
 {
   "version": 2,
   "points": {
-    "RED": 51,
+    "RED": 46,
     "GREEN": 108,
     "BLUE": 72,
     "YELLO": 63,
@@ -654,11 +654,11 @@
       "credit": 10
     },
     "473": {
-      "tier": "epic",
+      "tier": "featured",
       "uid": "175",
       "user": "tix",
       "clan": "RED",
-      "credit": 10
+      "credit": 5
     },
     "1527": {
       "tier": "epic",
