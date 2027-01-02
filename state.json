@@ -1,16 +1,16 @@
 {
   "version": 2,
   "points": {
-    "RED": 46,
-    "GREEN": 108,
-    "BLUE": 72,
+    "RED": 51,
+    "GREEN": 107,
+    "BLUE": 71,
     "YELLO": 63,
     "TCD": 5,
     "BRD": 1
   },
   "levels": {
     "409": {
-      "tier": "mythic",
+      "tier": "star",
       "uid": "127",
       "user": "Astro",
       "clan": null,
@@ -654,11 +654,11 @@
       "credit": 10
     },
     "473": {
-      "tier": "featured",
+      "tier": "epic",
       "uid": "175",
       "user": "tix",
       "clan": "RED",
-      "credit": 5
+      "credit": 10
     },
     "1527": {
       "tier": "epic",
@@ -1792,13 +1792,6 @@
       "uid": "111",
       "user": "gdbigqb",
       "clan": "YELLO",
-      "credit": 1
-    },
-    "205": {
-      "tier": "star",
-      "uid": "94",
-      "user": "masterfes",
-      "clan": "BLUE",
       "credit": 1
     },
     "1456": {
@@ -3173,20 +3166,6 @@
       "clan": "GREEN",
       "credit": 1
     },
-    "111": {
-      "tier": "star",
-      "uid": "77",
-      "user": "Electrosounds",
-      "clan": "GREEN",
-      "credit": 1
-    },
-    "133": {
-      "tier": "star",
-      "uid": "77",
-      "user": "Electrosounds",
-      "clan": "GREEN",
-      "credit": 1
-    },
     "142": {
       "tier": "star",
       "uid": "77",
@@ -3311,6 +3290,13 @@
       "uid": "268",
       "user": "Pimsik",
       "clan": "YELLO",
+      "credit": 1
+    },
+    "108": {
+      "tier": "star",
+      "uid": "77",
+      "user": "electrosounds",
+      "clan": "GREEN",
       "credit": 1
     }
   }
